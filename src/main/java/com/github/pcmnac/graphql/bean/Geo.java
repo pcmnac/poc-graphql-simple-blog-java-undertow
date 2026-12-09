@@ -1,22 +1,6 @@
 package com.github.pcmnac.graphql.bean;
 
-public class Geo {
-    private double lat;
-    private double lng;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
-    public double getLat() {
-        return lat;
-    }
-
-    public void setLat(double lat) {
-        this.lat = lat;
-    }
-
-    public double getLng() {
-        return lng;
-    }
-
-    public void setLng(double lng) {
-        this.lng = lng;
-    }
-}
+@JsonIgnoreProperties(ignoreUnknown = true)
+public record Geo(double lat, double lng) {}

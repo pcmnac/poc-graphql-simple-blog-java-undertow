@@ -38,3 +38,11 @@ Window
 
 out
 
+
+# Environment files (see .env.example)
+.env
+.env.*
+!.env.example
+.kotlin/
+.vscode/
+*.log
