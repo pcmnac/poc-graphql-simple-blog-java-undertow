@@ -82,6 +82,10 @@ Environment variables, all optional; see [`.env.example`](./.env.example). A bad
 - **Dependabot** (`.github/dependabot.yml`) bumps Gradle and Actions weekly with a 3-day cooldown. Gradle has no
   install-time quarantine setting, so the cooldown is the only release-age delay.
 
+## Documentation
+
+[AGENTS.md](./AGENTS.md) (for coding agents), [docs/adr](./docs/adr/README.md) (decisions), [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Security
 
 See [SECURITY.md](./SECURITY.md).
